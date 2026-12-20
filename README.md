@@ -14,6 +14,14 @@ This repository presents selected personal project concepts and non-confidential
 | PowerShell Toolkit | Read-only access auditing and operational automation | Public demo |
 | DevOps Lab | CI/CD, containers, infrastructure as code | Learning / lab |
 
+## AI and infrastructure projects
+
+- [AI Incident Triage](projects/ai-infrastructure): synthetic ML classifier for incident categories.
+- [AI Runbook Assistant](projects/ai-infrastructure): retrieval and optional local LLM generation.
+- [LLM Infrastructure Monitor](projects/ai-infrastructure): localhost model service and latency check.
+
+These are AI-assisted demonstration projects, with seven passing unit tests (live model not tested). The lab also documents upstream open-source references.
+
 ## Digital product projects
 
 | Project | Scope | Status |
